@@ -39,7 +39,12 @@ Write a program that computes the net amount of a bank account based a transacti
 
 ### **Input:**
 
+![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/2.1.PNG?raw=true)
+
+
 ### **Output:**
+
+![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/2.2.PNG?raw=true)
 
 # Task 3
 
@@ -51,7 +56,13 @@ Consider the following scenario. You have a list of students who are attending c
 
 ### **Input:**
 
+![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/3.1.PNG?raw=true)
+
+
 ### **Output:**
+
+![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/3.2.PNG?raw=true)
+
 
 # Task 4
 
@@ -61,7 +72,12 @@ Given a string, find the longest substring without repeating characters along wi
 
 ### **Input:**
 
+![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/4.1.PNG?raw=true)
+
+
 ### **Output:**
+
+![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/4.2.PNG?raw=true)
 
 # Task 5
 . Write a python program to create any one of the following management systems. 
@@ -112,7 +128,13 @@ Sample output: Save the table in this link into a file
 
 ### **Input Code:**
 
+![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/6.1.PNG?raw=true)
+
+
 ### **Output:**
+
+![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/6o.PNG?raw=true)
+
 
 
 
