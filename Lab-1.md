@@ -81,10 +81,10 @@ h. Create instances of all classes and show the relationship between them
 We have implemented Library Management System.
 
 ### **Input:**
-## Created five classes Person,BookDetails,Librarian,Allotment,Student
+## Created five classes Person, BookDetails, Librarian, Allotment, Student
 ![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/5.1.PNG?raw=true)
 
-## Used init constructor in all the classes and defined private member of person class
+## Used init constructor in all the classes and defined private member of Person class
 
 ![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/5.2.PNG?raw=true)
 
