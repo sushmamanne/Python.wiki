@@ -7,20 +7,17 @@ Name: Sushmasri Surapaneni, Class ID:35
 
 Youtube Link: 
 # Objective:
+
 The main objective of this assignment is to make one familiar about the basic concepts like dictionaries, sets, web scraping, multiple inheritance.
 # Task 1
-Write a program that computes the net amount of a bank account based a transaction log from console input. The transaction log format is shown as following:
 
-   Suppose the following input is supplied to the program:
-  
+Write a program that computes the net amount of a bank account based a transaction log from console input. The transaction log format is shown as following:
+Suppose the following input is supplied to the program:
    Deposit 300
    Deposit 250
    Withdraw 100
    Deposit 50
-
-   Then the output should be Total - $500
-
-    
+Then the output should be Total - $500
    
 ### **Input:**
 
@@ -80,7 +77,7 @@ Given a string, find the longest substring without repeating characters along wi
 ![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/4.2.PNG?raw=true)
 
 # Task 5
-. Write a python program to create any one of the following management systems. 
+Write a python program to create any one of the following management systems. 
 	 1. Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger etc.)
      2. Library Management System (eg: Student, Book, Faculty, Department etc.)
 
@@ -120,9 +117,11 @@ We have implemented Library Management System.
 
 ![](https://github.com/sushmamanne/Python/blob/master/Python/Lab1/documentation/5op.PNG?raw=true)
 
+The last three lines in the output are the result of the instances that are created for all classes.
+
 # Task 6
 
- Program a code which download a webpage contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file. 
+Program a code which download a webpage contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file. 
 Sample input: https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States
 Sample output: Save the table in this link into a file
 
