@@ -32,9 +32,12 @@ Output:
 3. use the SVM with RBF kernel on the same dataset. How the result changed?
 
 Source Code: 
+
 ![](https://github.com/sushmamanne/Python/blob/master/Python/ICP4/documentation/2.1.PNG?raw=true)
 
 ![](https://github.com/sushmamanne/Python/blob/master/Python/ICP4/documentation/2.2.PNG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/Python/ICP4/documentation/2.3.PNG?raw=true)
 
 Output: 
 
