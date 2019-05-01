@@ -137,8 +137,205 @@ B.Code to show the loss on TensorBoard
 
 ![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/2qs/screenshots/code/2.JPG?raw=true)
 
+Output:
+
 ![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/2qs/screenshots/output/2.1.JPG?
 raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/2qs/screenshots/output/2.2.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/2qs/screenshots/output/2.3.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/2qs/screenshots/output/2.4.JPG?raw=true)
+
+C.We have changed three parameters which are Learning rate, Batch size and and optimizers (Adam and SGD) and found that accuracy has increased by changing these parameters.
+
+Code: 
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/2qs/screenshots/code/3.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/2qs/screenshots/code/4.JPG?raw=true)
+
+Output:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/2qs/screenshots/output/3.3.JPG?
+raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/2qs/screenshots/output/3.4.JPG?
+raw=true)
+
+Output before changing parameters:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/2qs/screenshots/output/3.5.JPG?raw=true)
+
+Output after changing parameters:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/2qs/screenshots/output/3.6.JPG?raw=true)
+
+### Task 3:
+
+We have choosed Monkey-species dataset and implemented the image classification on that dataset.
+
+Code and Output:  
+
+Importing Libraries
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/1.JPG?raw=true)
+
+Loaading the Data and unzipping the files:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/2.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/3.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/4.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/5.JPG?raw=true)
+
+Preprocessing the Data:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/6.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/7.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/8.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/9.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/10.JPG?raw=true)
+
+Building the model:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/11.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/12.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/13.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/14.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/15.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/16.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/17.JPG?raw=true)
+
+Loss and Accuracy Curves:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/18.JPG?raw=true)
+
+Final Accuracy of the model: 98.53%
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/3qs/screenshots/19.JPG?raw=true)
+
+### Task 4:
+
+For this question we have downloaded the given data set and implemented sentiment analysis on movie reviews. 
+
+Code and Output:
+
+Importing libraries:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/1.JPG?raw=true)
+
+Loading train and test data sets and basic visualizations:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/2.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/3.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/4.JPG?raw=true)
+
+Adding Sentiment column to test dataset and joining train and test for preprocessing:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/5.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/6.JPG?raw=true)
+
+Cleaning Review:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/7.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/8.JPG?raw=true)
+
+Separating Training and test dataset:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/9.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/10.JPG?raw=true)
+
+Splitting Train dataset into train and 20% validation set and finding number of unique words in train set.
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/11.JPG?raw=true)
+
+So next we are finding max length of a review in train set and then tokenized text and applied sequence padding.
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/12.JPG?raw=true)
+
+Now Building CNN Model:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/13.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/14.JPG?raw=true)
+
+Now fitting the model and saving the output into a csv file named Sub1 in which we have the sentiment along with the phrase id.
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/15.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/16.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/4qs/screenshots/17.JPG?raw=true)
+
+### Task 5:
+
+5.This question is to implement sentiment analysis on movie reviews dataset same as the 4th question using LSTM Neural network. Here until preprocessing the data everything is same as the 4th question. Instead of CNN model we are using LSTM model and predicting.
+
+The code and output for LSTM Model is as follows:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/5qs/screenshots/1.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/5qs/screenshots/2.JPG?raw=true)
+
+Fitting the model:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/5qs/screenshots/3.JPG?raw=true)
+
+Now predicting the sentiment and saving it to sub2.csv file.
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/5qs/screenshots/4.JPG?raw=true)
+
+### Task 6:
+
+When compared the results of CNN and LSTM models we observed that for the text classification of this dataset CNN model has more accuracy than LSTM model. That is CNN model has around 71% accuracy whereas LSTM has around 54% accuracy. Therefore we prefer to use CNN model for the text classification of this dataset.
+
+Also we have changed the parameters like optimizer from Adam to SGD and learning rate from 0.0001 to 0.01 and activation function from ‘relu’ to ‘tanh’. After making all these changes we have observed that a model with activation function ‘relu’ and optimizer Adam and with minimum learning rate yields better performance with more accuracy.
+
+Code with ‘tanh’ function and optimizer SGD for LSTM model:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/6qs/1.JPG?raw=true)
+
+Output:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/6qs/2.JPG?raw=true)
+
+So when we have used Adam optimizer in 5th question we got more accuracy around 54.49% whereas in the above code while using SGD optimizer we got accuracy 50%. So using Adam optimizer with minimum learning rate yields good model.
+
+Code with tanh optimizer for CNN model:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/6qs/3.JPG?raw=true)
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/6qs/3.2.JPG?raw=true)
+
+Output:
+
+![](https://github.com/sushmamanne/Python/blob/master/DeepLearning/Lab3/documentation/6qs/4.JPG?raw=true)
+
+So when we have used Adam optimizer in 4th question we got more accuracy around 71% whereas in the above code while using SGD optimizer we got accuracy 51%. So using Adam optimizer with minimum learning rate yields good model.
+
+
+
+
+
 
 
 
